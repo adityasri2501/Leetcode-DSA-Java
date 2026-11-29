@@ -467,4 +467,12 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
