@@ -323,6 +323,7 @@ Happy coding! 🚀
 | [0094-binary-tree-inorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Tree
 |  |
 | ------- |
@@ -487,6 +488,7 @@ Happy coding! 🚀
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2076-process-restricted-friend-requests) |
 ## Combinatorics
 |  |
@@ -512,4 +514,13 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
