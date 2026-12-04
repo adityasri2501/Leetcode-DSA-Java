@@ -19,8 +19,8 @@ class Solution {
 
         if (lside == null && rside == null) {
             return true;
-        } else if ((lside != null && rside == null) || (lside == null && rside != null) || lside.val != rside.val) {
-            System.out.println("Stopping recursion");
+        } else if (lside == null || rside == null || lside.val != rside.val) {
+            // System.out.println("Stopping recursion");
             return false;
         }
 
@@ -34,7 +34,7 @@ class Solution {
     public boolean isSymmetric(TreeNode root) {
 
         if (root.left != null && root.right != null) {
-            System.out.println("Calling function");
+            // System.out.println("Calling function");
             return check(root.left, root.right);
         } else if (root.left == null && root.right == null) {
             return true;
