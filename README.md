@@ -320,11 +320,13 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0094-binary-tree-inorder-traversal) |
+| [0101-symmetric-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0101-symmetric-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0094-binary-tree-inorder-traversal) |
+| [0101-symmetric-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0101-symmetric-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -332,6 +334,7 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0094-binary-tree-inorder-traversal) |
+| [0101-symmetric-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0101-symmetric-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
 ## Divide and Conquer
 |  |
@@ -519,6 +522,7 @@ Happy coding! 🚀
 ## Breadth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0101-symmetric-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Topological Sort
