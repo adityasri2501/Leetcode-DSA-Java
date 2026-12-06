@@ -326,6 +326,7 @@ Happy coding! 🚀
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
+| [0404-sum-of-left-leaves](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0404-sum-of-left-leaves) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -333,6 +334,7 @@ Happy coding! 🚀
 | [0101-symmetric-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0101-symmetric-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
+| [0404-sum-of-left-leaves](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0404-sum-of-left-leaves) |
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Tree
@@ -343,6 +345,7 @@ Happy coding! 🚀
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
+| [0404-sum-of-left-leaves](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0404-sum-of-left-leaves) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -534,6 +537,7 @@ Happy coding! 🚀
 | ------- |
 | [0101-symmetric-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0101-symmetric-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0404-sum-of-left-leaves) |
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Topological Sort
