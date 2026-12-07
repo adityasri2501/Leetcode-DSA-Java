@@ -58,6 +58,7 @@ class Solution {
         }
 
         if(half){
+            str = null;
             return -1;
         }
 
@@ -70,6 +71,7 @@ class Solution {
             }
         }
 
+        str = null;
         return ans;
     }
 }
