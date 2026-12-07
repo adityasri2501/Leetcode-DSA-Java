@@ -249,6 +249,7 @@ Happy coding! 🚀
 | [0135-candy](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0179-largest-number) |
 | [0455-assign-cookies](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0455-assign-cookies) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
@@ -400,6 +401,7 @@ Happy coding! 🚀
 | [0392-is-subsequence](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0412-fizz-buzz) |
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -419,6 +421,7 @@ Happy coding! 🚀
 | [0119-pascals-triangle-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0119-pascals-triangle-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0392-is-subsequence](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0392-is-subsequence) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sliding Window
 |  |
 | ------- |
