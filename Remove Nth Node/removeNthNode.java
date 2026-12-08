@@ -1,6 +1,7 @@
 class ListNode {
     int val;
     ListNode next;
+    public int data;
 
     ListNode() {
     }
