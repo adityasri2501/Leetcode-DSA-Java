@@ -143,6 +143,7 @@ Happy coding! 🚀
 | [1539-kth-missing-positive-number](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1539-kth-missing-positive-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2301-match-substring-after-replacement) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2965-find-missing-and-repeated-values](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2965-find-missing-and-repeated-values) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -307,6 +308,7 @@ Happy coding! 🚀
 | [0560-subarray-sum-equals-k](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0957-prison-cells-after-n-days](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0957-prison-cells-after-n-days) |
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2965-find-missing-and-repeated-values) |
 | [3934-smallest-unique-subarray](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3934-smallest-unique-subarray) |
 ## Floyd's Cycle Finding Algorithm
@@ -410,6 +412,7 @@ Happy coding! 🚀
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2301-match-substring-after-replacement](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3884-first-matching-character-from-both-ends) |
@@ -476,6 +479,7 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
 | ------- |
