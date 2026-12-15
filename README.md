@@ -142,6 +142,7 @@ Happy coding! 🚀
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1539-kth-missing-positive-number](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1539-kth-missing-positive-number) |
 | [1992-find-all-groups-of-farmland](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1992-find-all-groups-of-farmland) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2301-match-substring-after-replacement) |
@@ -292,6 +293,7 @@ Happy coding! 🚀
 | [0074-search-a-2d-matrix](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0240-search-a-2d-matrix-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1992-find-all-groups-of-farmland) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2965-find-missing-and-repeated-values](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -436,6 +438,7 @@ Happy coding! 🚀
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0392-is-subsequence](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0392-is-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Sliding Window
 |  |
 | ------- |
