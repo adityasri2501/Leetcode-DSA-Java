@@ -148,6 +148,7 @@ Happy coding! 🚀
 | [2301-match-substring-after-replacement](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2301-match-substring-after-replacement) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2965-find-missing-and-repeated-values](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2965-find-missing-and-repeated-values) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3934-smallest-unique-subarray](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3934-smallest-unique-subarray) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -439,6 +440,7 @@ Happy coding! 🚀
 | [0392-is-subsequence](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0392-is-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -474,6 +476,7 @@ Happy coding! 🚀
 | [1352-product-of-the-last-k-numbers](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1352-product-of-the-last-k-numbers) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2256-minimum-average-difference](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Manacher
 |  |
 | ------- |
@@ -585,4 +588,8 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
