@@ -150,6 +150,7 @@ Happy coding! 🚀
 | [2965-find-missing-and-repeated-values](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2965-find-missing-and-repeated-values) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3934-smallest-unique-subarray) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
@@ -273,6 +274,7 @@ Happy coding! 🚀
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3842-toggle-light-bulbs](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Quicksort
 |  |
@@ -315,6 +317,7 @@ Happy coding! 🚀
 | [1202-smallest-string-with-swaps](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1202-smallest-string-with-swaps) |
 | [2301-match-substring-after-replacement](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2965-find-missing-and-repeated-values) |
+| [3842-toggle-light-bulbs](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3934-smallest-unique-subarray) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -463,6 +466,7 @@ Happy coding! 🚀
 | [2390-removing-stars-from-a-string](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3842-toggle-light-bulbs) |
 ## Bubble Sort
 |  |
 | ------- |
