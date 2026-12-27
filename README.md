@@ -175,6 +175,7 @@ Happy coding! 🚀
 | [3099-harshad-number](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3099-harshad-number) |
 | [3360-stone-removal-game](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -426,6 +427,7 @@ Happy coding! 🚀
 | [2390-removing-stars-from-a-string](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -467,6 +469,7 @@ Happy coding! 🚀
 | [3360-stone-removal-game](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3894-traffic-signal-color) |
 ## Bubble Sort
 |  |
 | ------- |
