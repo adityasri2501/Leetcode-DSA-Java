@@ -208,6 +208,7 @@ Happy coding! 🚀
 | [0209-minimum-size-subarray-sum](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0278-first-bad-version) |
 | [0633-sum-of-square-numbers](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0633-sum-of-square-numbers) |
 | [1201-ugly-number-iii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -599,4 +600,8 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
