@@ -122,6 +122,7 @@ Happy coding! 🚀
 | [0136-single-number](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0204-count-primes) |
@@ -269,6 +270,7 @@ Happy coding! 🚀
 | ------- |
 | [0075-sort-colors](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
@@ -310,6 +312,7 @@ Happy coding! 🚀
 | [0073-set-matrix-zeroes](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
@@ -376,6 +379,7 @@ Happy coding! 🚀
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0240-search-a-2d-matrix-ii) |
 ## Merge Sort
@@ -385,12 +389,14 @@ Happy coding! 🚀
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/adityasri2501/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 ## Database
 |  |
