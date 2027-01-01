@@ -13,7 +13,7 @@ class Solution {
     public void rotate(int[] arr, int d) {
         d %= arr.length;
         reverse(arr, arr.length - d, arr.length - 1);
-        reverse(arr, 0, arr.length -d - 1);
+        reverse(arr, 0, arr.length - d - 1);
         reverse(arr, 0, arr.length - 1);
     }
 }
